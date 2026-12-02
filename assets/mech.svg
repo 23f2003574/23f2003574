@@ -2,43 +2,37 @@
 <style>
 .m{transform-box:fill-box;transform-origin:0 0}
 .c{transform-box:fill-box;transform-origin:50% 50%}
-.t{transform-box:fill-box;transform-origin:50% 0}
-.b{transform-box:fill-box;transform-origin:50% 100%}
 #fade{animation:fade 9s infinite}
 #drive{animation:drive 9s infinite ease-in}
 #rev{animation:rev 9s infinite}
 #flash{animation:flash 9s infinite;transform-box:fill-box;transform-origin:50% 50%}
+#headg{animation:headg 9s infinite ease-in-out}
 #legL{animation:legL 9s infinite ease-in-out}
 #legR{animation:legR 9s infinite ease-in-out}
 #torso{animation:torso 9s infinite ease-in-out}
-#head{animation:head 9s infinite ease-in-out}
 #chest{animation:chest 9s infinite ease-in-out}
-#eyeL{animation:eyeL 9s infinite ease-in-out}
-#eyeR{animation:eyeR 9s infinite ease-in-out}
-#ant{animation:ant 9s infinite ease-in-out}
 #armL{animation:armL 9s infinite ease-in-out}
 #armR{animation:armR 9s infinite ease-in-out}
+#win{animation:win 9s infinite ease-out}
 .wh{animation:wheel 9s infinite ease-in-out}
 #lamp{animation:lamp 9s infinite}
 #lines{animation:lines 9s infinite}
 .sp{animation:spin .35s linear infinite}
 @keyframes fade{0%{opacity:0}2%,100%{opacity:1}}
-@keyframes drive{0%,44%{transform:translateX(0px)}100%{transform:translateX(860px)}}
-@keyframes rev{0%,40%{transform:translateY(0px)}41%{transform:translateY(-2px)}42%{transform:translateY(0px)}43%{transform:translateY(-2px)}44%,100%{transform:translateY(0px)}}
+@keyframes drive{0%,46%{transform:translateX(0px)}100%{transform:translateX(860px)}}
+@keyframes rev{0%,42%{transform:translateY(0px)}43%{transform:translateY(-2px)}44%{transform:translateY(0px)}45%{transform:translateY(-2px)}46%,100%{transform:translateY(0px)}}
+@keyframes headg{0%,10%{transform:translateY(0px);opacity:1}26%{transform:translateY(50px);opacity:1}30%,100%{transform:translateY(50px);opacity:0}}
 @keyframes torso{0%,12%{transform:translate(0px,0px) scale(1,1)}36%,100%{transform:translate(-14px,28px) scale(1.419,.889)}}
-@keyframes head{0%,16%{transform:translate(0px,0px) scale(1,1);fill:#1f1235}38%,100%{transform:translate(62px,70px) scale(1.333,1.308);fill:#5b21b6}}
-@keyframes eyeL{0%,16%{transform:translate(0px,0px) scale(1,1)}38%,100%{transform:translate(72px,68px) scale(1.143,2.8)}}
-@keyframes eyeR{0%,16%{transform:translate(0px,0px) scale(1,1)}38%,100%{transform:translate(71px,68px) scale(1.143,2.8)}}
-@keyframes ant{0%,12%{transform:scaleY(1)}26%,100%{transform:scaleY(0)}}
 @keyframes chest{0%,14%{transform:translate(0px,0px) scale(1,1);fill:#3ddc84}38%,100%{transform:translate(-30px,48px) scale(4.4,.375);fill:#3b0a6b}}
 @keyframes legL{0%,12%{transform:translate(0px,0px) scale(1,1)}36%,100%{transform:translate(-22px,22px) scale(2.75,.1429)}}
 @keyframes legR{0%,12%{transform:translate(0px,0px) scale(1,1)}36%,100%{transform:translate(-8px,22px) scale(2.75,.1429)}}
-@keyframes armL{0%{transform:translate(0px,0px) scale(1) rotate(0deg);opacity:1}5%{transform:translate(0px,0px) scale(1) rotate(-14deg);opacity:1}9%,12%{transform:translate(0px,0px) scale(1) rotate(0deg);opacity:1}28%,100%{transform:translate(28px,24px) scale(.05) rotate(0deg);opacity:0}}
-@keyframes armR{0%{transform:translate(0px,0px) scale(1) rotate(0deg);opacity:1}5%{transform:translate(0px,0px) scale(1) rotate(14deg);opacity:1}9%,12%{transform:translate(0px,0px) scale(1) rotate(0deg);opacity:1}28%,100%{transform:translate(-28px,24px) scale(.05) rotate(0deg);opacity:0}}
+@keyframes armL{0%{transform:translate(0px,0px) scale(1,1) rotate(0deg)}5%{transform:translate(0px,0px) scale(1,1) rotate(-10deg)}9%,12%{transform:translate(0px,0px) scale(1,1) rotate(0deg)}22%{transform:translate(0px,0px) scale(1,1) rotate(-70deg);fill:#6d28d9}38%,100%{transform:translate(92px,40px) scale(1.4286,.7727) rotate(0deg);fill:#5b21b6}}
+@keyframes armR{0%{transform:translate(0px,0px) scale(1,1) rotate(0deg)}5%{transform:translate(0px,0px) scale(1,1) rotate(10deg)}9%,12%{transform:translate(0px,0px) scale(1,1) rotate(0deg)}22%{transform:translate(0px,0px) scale(1,1) rotate(70deg);fill:#6d28d9}38%,100%{transform:translate(36px,40px) scale(1.4286,.7727) rotate(0deg);fill:#5b21b6}}
+@keyframes win{0%,38%{opacity:0;transform:scale(.2)}44%,100%{opacity:1;transform:scale(1)}}
 @keyframes wheel{0%,26%{transform:scale(0)}35%{transform:scale(1.2)}39%,100%{transform:scale(1)}}
-@keyframes lamp{0%,36%{opacity:0}40%,100%{opacity:1}}
-@keyframes lines{0%,44%{opacity:0}48%,100%{opacity:.7}}
-@keyframes flash{0%,32%{opacity:0;transform:scale(.3)}36%{opacity:1;transform:scale(1.4)}44%,100%{opacity:0;transform:scale(2)}}
+@keyframes lamp{0%,38%{opacity:0}42%,100%{opacity:1}}
+@keyframes lines{0%,46%{opacity:0}50%,100%{opacity:.7}}
+@keyframes flash{0%,34%{opacity:0;transform:scale(.3)}38%{opacity:1;transform:scale(1.4)}46%,100%{opacity:0;transform:scale(2)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 </style>
 <line x1="0" y1="151" x2="800" y2="151" stroke="#8b949e" stroke-width="2" stroke-dasharray="14 10" opacity=".5"/>
@@ -47,16 +41,14 @@
 <g id="flash"><circle cx="66" cy="110" r="22" fill="#3ddc84" opacity=".85"/><circle cx="66" cy="110" r="11" fill="#fff"/></g>
 <g id="drive"><g id="rev">
 <g id="lines" stroke="#8b949e" stroke-width="3" stroke-linecap="round"><line x1="-50" y1="100" x2="-8" y2="100"/><line x1="-70" y1="116" x2="-8" y2="116"/><line x1="-40" y1="132" x2="-8" y2="132"/></g>
+<g id="headg"><rect x="30" y="30" width="30" height="26" rx="5" fill="#1f1235"/><rect x="36" y="38" width="7" height="5" fill="#3ddc84"/><rect x="47" y="38" width="7" height="5" fill="#3ddc84"/><rect x="43" y="20" width="4" height="10" fill="#3ddc84"/></g>
 <rect id="legL" class="m" x="22" y="108" width="16" height="42" rx="3" fill="#3b0a6b"/>
 <rect id="legR" class="m" x="52" y="108" width="16" height="42" rx="3" fill="#3b0a6b"/>
 <rect id="torso" class="m" x="14" y="58" width="62" height="54" rx="6" fill="#8b3fd9"/>
-<rect id="head" class="m" x="30" y="30" width="30" height="26" rx="5" fill="#1f1235"/>
+<rect id="armL" class="m" x="0" y="60" width="14" height="44" rx="4" fill="#6d28d9"/>
+<rect id="armR" class="m" x="76" y="60" width="14" height="44" rx="4" fill="#6d28d9"/>
 <rect id="chest" class="m" x="30" y="70" width="30" height="16" rx="3" fill="#3ddc84"/>
-<rect id="armL" class="t" x="0" y="60" width="14" height="44" rx="4" fill="#6d28d9"/>
-<rect id="armR" class="t" x="76" y="60" width="14" height="44" rx="4" fill="#6d28d9"/>
-<rect id="eyeL" class="m" x="36" y="38" width="7" height="5" fill="#3ddc84"/>
-<rect id="eyeR" class="m" x="47" y="38" width="7" height="5" fill="#3ddc84"/>
-<rect id="ant" class="b" x="43" y="20" width="4" height="10" fill="#3ddc84"/>
+<rect id="win" class="c" x="108" y="106" width="18" height="14" rx="2" fill="#3ddc84" opacity="0"/>
 <rect id="lamp" x="128" y="124" width="6" height="6" fill="#ffd23f" opacity="0"/>
 <g class="wh c"><circle cx="22" cy="138" r="12" fill="#1f1235"/><g class="sp c"><line x1="22" y1="130" x2="22" y2="146" stroke="#8b949e" stroke-width="3"/><line x1="14" y1="138" x2="30" y2="138" stroke="#8b949e" stroke-width="3"/></g></g>
 <g class="wh c"><circle cx="62" cy="138" r="12" fill="#1f1235"/><g class="sp c"><line x1="62" y1="130" x2="62" y2="146" stroke="#8b949e" stroke-width="3"/><line x1="54" y1="138" x2="70" y2="138" stroke="#8b949e" stroke-width="3"/></g></g>
